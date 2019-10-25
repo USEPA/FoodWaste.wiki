@@ -25,7 +25,7 @@ These steps use the Windows Command Prompt to set up the Python environments nec
 4.  Create a Food Waste virtual environment with the command **mkvirtualenv gemm**
 5.  Switch between environments with the command **workon {env_name}**
 ***
-## Setup Python Django project in Visual Studio 2017
+## Setup Python Django project in Visual Studio 2019
 A fresh clone of Food Waste should not have any Visual Studio related files, such as .sln, .pyproj, .vs/, etc.
 If it does, then delete them. You’ll need to set up your local environment anyway.
 1.  Open Visual Studio and select File > New > Project
