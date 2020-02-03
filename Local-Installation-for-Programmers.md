@@ -158,3 +158,4 @@ REFERENCE: https://code.visualstudio.com/docs/python/tutorial-django
 3. In new Terminal Window: source env/bin/activate
 4. Activate VM: django-admin startproject FoodWaste
 5. Verify VM: python manage.py runserver
+6. Ctrl+click the http://127.0.0.1:8000/
