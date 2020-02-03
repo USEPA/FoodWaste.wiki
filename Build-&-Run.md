@@ -4,7 +4,7 @@ Please refer to the User Manual (UM) and LMMD  [Software Configuration Managemen
 
 ## SYSTEM REQUIREMENTS
 
-285 MB of disk space is required for installation. The GREENSCOPE model is CPU intensive; a system with a fast CPU and a minimum of 1 GB RAM is recommended.
+285 MB of disk space is required for installation.
 
 ## DISTRIBUTION
 
