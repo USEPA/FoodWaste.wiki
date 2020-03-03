@@ -146,16 +146,3 @@ From root E4S folder, execute as su:
   * **git remote add origin <https://dyoung11@github.com/USEPA/FoodWaste.git>**
   * **git push origin master/branch_name** (to merge server version with github version)
   * **git pull origin master/branch_name** (to merge github version with server version)
-
-## Prerequisites for MAC OS and Linux Users
-
-### Visual Studio Code
-
-REFERENCE: <https://code.visualstudio.com/docs/python/tutorial-django>
-
-1. Change Directory: cd ~/ExistingData/FoodWaste/FoodWaste
-2. Create virtual env: python -m pip install django
-3. In new Terminal Window: source env/bin/activate
-4. Activate VM: django-admin startproject FoodWaste
-5. Verify VM: python manage.py runserver
-6. Ctrl+click the <http://127.0.0.1:8000/>
