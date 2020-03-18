@@ -25,7 +25,10 @@ Prerequisites
 ## Debug Walkthrough
 
 1. Create a virtual environment for the project if one doesn’t already exist.
+   * To select a specific environment, use the _Python: Select Interpreter_ command from Command Palette (⇧⌘P).
+   * _**Python: Select Interpreter**_ command (i.e., python 3.8.2)
 2. Install dependencies from the requirements.txt file for the project.
+   * _**pip3 install -r requirements.txt**_
 3. Navigate to the folder level containing manage.py file.
 4. Open this folder level with VS Code.
 5. Create a new launch.json file for debugging:
