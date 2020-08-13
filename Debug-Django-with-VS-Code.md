@@ -41,4 +41,4 @@ Prerequisites
 7. Press F5 to begin debugging.
 8. Open a browser and navigate to localhost:8000 (the port may vary).
 
-NOTE: At this time the debugger doesn’t automatically open a browser. This functionality is likely possible, but Jacob will need to research it some more.
+NOTE: At this time the debugger doesn’t automatically open a browser. This functionality is likely possible, will need to research it some more.
