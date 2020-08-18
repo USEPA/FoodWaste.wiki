@@ -8,7 +8,7 @@ Prerequisites
 * Python 3.x – Most of our Django projects utilize 3.8.
 * Pip
 * Virtual Environment packages from Pip:
-    * virtualenvwrapper (for Linux and Mac)
+  * virtualenvwrapper (for Linux and Mac)
     * virtualenvwrapper-win (for Windows)
 
 ## Install VS Code in Linux (Fedora)
@@ -31,7 +31,7 @@ Prerequisites
    * _**$ pip3 install -r requirements.txt**_
    * _**$ pip3 list -o**_ lists any outdated packages
    * _**$ sudo pip3 install [package_name] --upgrade**_ updates package
-   * **_$ source ~/.bashrc_** If issue finding virtualenv run the command 
+   * **_$ source ~/.bashrc_** If issue finding virtualenv run the command
 3. Navigate to the folder level containing manage.py file.
 4. Open this folder level with VS Code.
 5. Create a new launch.json file for debugging:
